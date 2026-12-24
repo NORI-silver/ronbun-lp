@@ -20,7 +20,7 @@ r("b.onclick=()=>location.hash=b.dataset.f","b.onclick=()=>location.href=P(b.dat
 r("location.hash=n.dataset.f;n.focus()","n.focus()")
 r("fetch('articles.json')","fetch('/articles.json')")
 r("A.find(x=>x.id==='plan')","A.find(x=>x.id==='plan')",s.count("A.find(x=>x.id==='plan')"))
-r("const view=()=>{","const P=h=>h==='new'?'/':h.startsWith('a-')?`/a/${h.slice(2)}/`:h.startsWith('g-')?`/guide/${h.slice(2)}/`:h.startsWith('q-')?`/q/${h.slice(2)}/`:`/${h}/`;\nconst view=()=>{draw();document.querySelectorAll('a[href^=\"#\"]').forEach(a=>a.setAttribute('href',P(a.getAttribute('href').slice(1))))};\nconst draw=()=>{")
+r("const view=()=>{","const P=h=>h==='new'?'/':h.startsWith('a-')?`/a/${h.slice(2)}/`:h.startsWith('g-')?`/guide/${h.slice(2)}/`:h.startsWith('q-')?`/q/${h.slice(2)}/`:`/${h}/`;\nconst view=()=>{draw();document.querySelectorAll('a[href^=\"#\"]:not([data-j])').forEach(a=>a.setAttribute('href',P(a.getAttribute('href').slice(1))))};\nconst draw=()=>{")
 s=re.sub(r'<meta name="claude:search"[^>]*>\n?','',s)
 r("編集上判断しています。</p>","編集上判断しています。</p><p style=\"margin-top:12px\"><a href=\"/about/\">このサイトについて・アクセス解析</a></p>")
 r("この見本はAIが論文と資料を読んで作り、","記事はAIが論文と資料を読んで作り、")
@@ -32,7 +32,7 @@ pages=[(h,('つかう論文｜研究を、暮らしに使える形に' if h=='ne
 pages+=[(f'q-{k}',f'{t}ときに読む研究｜つかう論文' if not t.endswith(('う','り')) else f'「{t}」に効く研究の読みもの｜つかう論文',f'「{t}」という悩みに関わる研究を、使い方と確かさつきでまとめました。') for k,t in Q.items()]
 pages+=[('g-switch','脳のスイッチを、自分で押す｜つかう論文','緊張、やる気、怒り、集中。いまの状態から、研究に基づく動かし方を選べます。5分の呼吸の案内つき。'),('g-motivation','やる気を動かす、7日間の練習｜つかう論文','やる気が出ないときの、1日10分の練習。始める前と後のやる気を記録し、自分に合う方法を探します。')]
 pages+=[('a-'+a['id'],a['title']+'｜つかう論文',a['lead']) for a in arts]
-ld={'a-'+a['id']:{'@context':'https://schema.org','@type':'Article','headline':a['title'],'description':a['lead'],'datePublished':a['date'],'inLanguage':'ja','mainEntityOfPage':HOST+path('a-'+a['id']),'publisher':{'@type':'Organization','name':'つかう論文'},'citation':{'@type':'ScholarlyArticle','name':a['source']['title'],'url':a['url']}} for a in arts}
+ld={'a-'+a['id']:{'@context':'https://schema.org','@type':'Article','headline':a['title'],'description':a['lead'],'datePublished':a['date'],'dateModified':a.get('updated',a['date']),'inLanguage':'ja','mainEntityOfPage':HOST+path('a-'+a['id']),'publisher':{'@type':'Organization','name':'つかう論文'},'citation':{'@type':'ScholarlyArticle','name':a['source']['title'],'url':a['url']}} for a in arts}
 h=functools.partial(SimpleHTTPRequestHandler,directory=OUT);h.log_message=lambda *a:None
 class H(SimpleHTTPRequestHandler):
     def __init__(self,*a,**k):super().__init__(*a,directory=OUT,**k)
@@ -64,7 +64,7 @@ os.makedirs(f'{OUT}/assets');open(f'{OUT}/assets/ga.js','w').write(open('/home/c
 css=re.search(r'<style>.*?</style>',s,re.S)[0];font=re.search(r'<link rel="stylesheet"[^>]*>',s)[0]
 os.makedirs(f'{OUT}/about');open(f'{OUT}/about/index.html','w').write('<!DOCTYPE html>\n<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>このサイトについて｜つかう論文</title><meta name="description" content="つかう論文の運営、記事の作り方、アクセス解析について。"><link rel="canonical" href="'+HOST+'/about/">'+'<meta name="google-site-verification" content="MmM3OGz9LIPxBOmE4jR8GdP4vACP_FrchZwBLT3W0sM">\n<script src="/assets/ga.js" defer></script>'+font+css+'<style>.ab{max-width:680px;margin:0 auto;padding:28px 22px 60px}.ab h2{font-size:21px;margin:40px 0 10px}.ab p{margin:0 0 14px}.ab ul{padding-left:1.2em}</style></head><body><main class="ab"><p><a href="/">つかう論文のトップへ</a></p><h1>このサイトについて</h1><p style="margin-top:20px">世界の研究をわかりやすく紹介し、使い方まで示す読みものです。個人（SHIOKONBU）が運営しています。</p><h2>記事の作り方</h2><p>AIが論文や大学の発表を読んで書いています。どこまで読んで確かめたかは、各記事の「確認」に書いています。専門家の監修は、まだ受けていません。</p><p>研究の紹介であり、診断や治療の案内ではありません。体や心の不調は、医療機関に相談してください。</p><h2>誤りの連絡</h2><p><a href="https://github.com/NORI-silver/ronbun-lp/issues">GitHubの連絡ページ</a>からお知らせください。公開の場なので、個人情報は書かないでください。</p>'+'<h2>アクセス解析について</h2><p>サイトをよくするために、Google LLC（アメリカ）のアクセス解析を使っています。</p><ul><li><b>送られる情報</b>：見たページのURL、直前に見たページ、道具を使った回数、ブラウザや端末の種類、IPアドレス、クッキーなどのID</li><li><b>送られない情報</b>：入力した文字や、選んだ項目の中身</li><li><b>使う目的</b>：見られたページや回数を集計し、内容を直すため</li><li><b>止め方</b>：<a href="https://tools.google.com/dlpage/gaoptout?hl=ja">Googleの無効化アドオン</a>か、ブラウザのクッキー設定で止められます</li></ul>'+'</main></body></html>')
 os.rmdir(f'{OUT}/_t')
-open(f'{OUT}/sitemap.xml','w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'<url><loc>{HOST}{path(k)}</loc><lastmod>{max(a["date"] for a in arts)}</lastmod></url>\n' for k,_,_ in pages)+f'<url><loc>{HOST}/about/</loc></url>\n'+'</urlset>\n')
+open(f'{OUT}/sitemap.xml','w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'<url><loc>{HOST}{path(k)}</loc><lastmod>{max(a.get("updated",a["date"]) for a in arts)}</lastmod></url>\n' for k,_,_ in pages)+f'<url><loc>{HOST}/about/</loc></url>\n'+'</urlset>\n')
 open(f'{OUT}/robots.txt','w').write(f'User-agent: *\nAllow: /\n\nSitemap: {HOST}/sitemap.xml\n')
 open(f'{OUT}/CNAME','w').write('ronbun.shiokonbu.com\n');open(f'{OUT}/.nojekyll','w').close()
 print(len(pages),'ページ',len(arts),'記事');print('\n'.join(sorted(set(bad))) or '問題なし')
