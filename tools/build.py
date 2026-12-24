@@ -1,29 +1,13 @@
-"""1記事1ページの静的サイトを作る。使い方: python3 tools/build.py 元フォルダ 出力フォルダ"""
+"""1記事1ページの静的サイトを作る。使い方: python3 tools/build.py tools/src /tmp/ronbun-out"""
 import json,re,sys,os,shutil,threading,functools,html
 from http.server import ThreadingHTTPServer,SimpleHTTPRequestHandler
 from playwright.sync_api import sync_playwright
-SRC,OUT=sys.argv[1:3];HOST='https://ronbun.shiokonbu.com'
+SRC,OUT=(sys.argv[1:3]+['tools/src','/tmp/ronbun-out'][len(sys.argv)-1:])[:2];HOST='https://ronbun.shiokonbu.com'
 # 専門家の確認、または論文本文の照合が済むまで公開しないもの
 HOLD={'bloat','neuter-age','asteroid'};HOLD_FIELD={'medical'};HOLD_GUIDE={'bigdog'}
 arts=[a for a in json.load(open(f'{SRC}/articles.json')) if a['id'] not in HOLD and a['field'] not in HOLD_FIELD]
-s=open(f'{SRC}/index.html').read()
-def r(x,y,n=1):
-    global s
-    assert s.count(x)==n,(s.count(x),x[:80]);s=s.replace(x,y)
+s=open(f'{SRC}/template.html').read()
 shutil.rmtree(OUT,ignore_errors=True);os.makedirs(OUT)
-i=s.index("const B=[[");j=s.index("const DY=");s=s[:i]+"const big=()=>'',wireBig=()=>{};\n"+s[j:]
-r("medical:'医療',","")
-s,n=re.subn(r'<a class="gcard" href="#g-bigdog">.*?</a>','',s);assert n==1
-r("const h=location.hash.slice(1),","const h=document.body.dataset.r||'new',")
-r("addEventListener('hashchange',view);","")
-r("b.onclick=()=>location.hash=b.dataset.f","b.onclick=()=>location.href=P(b.dataset.f)")
-r("location.hash=n.dataset.f;n.focus()","n.focus()")
-r("fetch('articles.json')","fetch('/articles.json')")
-r("A.find(x=>x.id==='plan')","A.find(x=>x.id==='plan')",s.count("A.find(x=>x.id==='plan')"))
-r("const view=()=>{","const P=h=>h==='new'?'/':h.startsWith('a-')?`/a/${h.slice(2)}/`:h.startsWith('g-')?`/guide/${h.slice(2)}/`:h.startsWith('q-')?`/q/${h.slice(2)}/`:`/${h}/`;\nconst view=()=>{draw();document.querySelectorAll('a[href^=\"#\"]:not([data-j])').forEach(a=>a.setAttribute('href',P(a.getAttribute('href').slice(1))))};\nconst draw=()=>{")
-s=re.sub(r'<meta name="claude:search"[^>]*>\n?','',s)
-r("編集上判断しています。</p>","編集上判断しています。</p><p style=\"margin-top:12px\"><a href=\"/about/\">このサイトについて・アクセス解析</a></p>")
-r("この見本はAIが論文と資料を読んで作り、","記事はAIが論文と資料を読んで作り、")
 os.makedirs(f'{OUT}/_t');open(f'{OUT}/articles.json','w').write(json.dumps(arts,ensure_ascii=False,separators=(',',':')))
 F={'new':'最新','animals':'動物','ai':'AI','brain':'脳','mind':'心','econ':'経済','chem':'化学','space':'宇宙'}
 path=lambda h:'/' if h=='new' else f'/a/{h[2:]}/' if h[:2]=='a-' else f'/guide/{h[2:]}/' if h[:2]=='g-' else f'/q/{h[2:]}/' if h[:2]=='q-' else f'/{h}/'
@@ -60,7 +44,7 @@ with sync_playwright() as p:
         if post:x=x.replace('<article id="post" hidden></article>','<article id="post">'+post+'</article>')
         open(dst+'index.html','w').write(x)
     b.close()
-os.makedirs(f'{OUT}/assets');open(f'{OUT}/assets/ga.js','w').write(open('/home/claude/ga.tpl.js').read().replace('__HOST__','ronbun.shiokonbu.com').replace('__TOOLS__','["bb","copy"]'))
+os.makedirs(f'{OUT}/assets');open(f'{OUT}/assets/ga.js','w').write(open(f'{SRC}/ga.tpl.js').read().replace('__HOST__','ronbun.shiokonbu.com').replace('__TOOLS__','["bb","copy"]'))
 css=re.search(r'<style>.*?</style>',s,re.S)[0];font=re.search(r'<link rel="stylesheet"[^>]*>',s)[0]
 os.makedirs(f'{OUT}/about');open(f'{OUT}/about/index.html','w').write('<!DOCTYPE html>\n<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>このサイトについて｜つかう論文</title><meta name="description" content="つかう論文の運営、記事の作り方、アクセス解析について。"><link rel="canonical" href="'+HOST+'/about/">'+'<meta name="google-site-verification" content="MmM3OGz9LIPxBOmE4jR8GdP4vACP_FrchZwBLT3W0sM">\n<script src="/assets/ga.js" defer></script>'+font+css+'<style>.ab{max-width:680px;margin:0 auto;padding:28px 22px 60px}.ab h2{font-size:21px;margin:40px 0 10px}.ab p{margin:0 0 14px}.ab ul{padding-left:1.2em}</style></head><body><main class="ab"><p><a href="/">つかう論文のトップへ</a></p><h1>このサイトについて</h1><p style="margin-top:20px">世界の研究をわかりやすく紹介し、使い方まで示す読みものです。個人（SHIOKONBU）が運営しています。</p><h2>記事の作り方</h2><p>AIが論文や大学の発表を読んで書いています。どこまで読んで確かめたかは、各記事の「確認」に書いています。専門家の監修は、まだ受けていません。</p><p>研究の紹介であり、診断や治療の案内ではありません。体や心の不調は、医療機関に相談してください。</p><h2>誤りの連絡</h2><p><a href="https://github.com/NORI-silver/ronbun-lp/issues">GitHubの連絡ページ</a>からお知らせください。公開の場なので、個人情報は書かないでください。</p>'+'<h2>アクセス解析について</h2><p>サイトをよくするために、Google LLC（アメリカ）のアクセス解析を使っています。</p><ul><li><b>送られる情報</b>：見たページのURL、直前に見たページ、道具を使った回数、ブラウザや端末の種類、IPアドレス、クッキーなどのID</li><li><b>送られない情報</b>：入力した文字や、選んだ項目の中身</li><li><b>使う目的</b>：見られたページや回数を集計し、内容を直すため</li><li><b>止め方</b>：<a href="https://tools.google.com/dlpage/gaoptout?hl=ja">Googleの無効化アドオン</a>か、ブラウザのクッキー設定で止められます</li></ul>'+'</main></body></html>')
 os.rmdir(f'{OUT}/_t')
