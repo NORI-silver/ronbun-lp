@@ -8,6 +8,11 @@ HOLD={'bloat','neuter-age','asteroid'};HOLD_FIELD={'medical'};HOLD_GUIDE={'bigdo
 arts=[a for a in json.load(open(f'{SRC}/articles.json')) if a['id'] not in HOLD and a['field'] not in HOLD_FIELD]
 s=open(f'{SRC}/template.html').read()
 shutil.rmtree(OUT,ignore_errors=True);os.makedirs(OUT)
+os.makedirs(f'{OUT}/assets')
+for name in ('favicon.svg','favicon.ico','apple-touch-icon.png','research-cover.svg'):
+    dst=f'{OUT}/assets/{name}' if name=='research-cover.svg' else f'{OUT}/{name}'
+    shutil.copyfile(f'{SRC}/brand/{name}',dst)
+home_cover=open(f'{SRC}/brand/home.html').read()
 os.makedirs(f'{OUT}/_t');open(f'{OUT}/articles.json','w').write(json.dumps(arts,ensure_ascii=False,separators=(',',':')))
 F={'new':'最新','odd':'ふしぎ','people':'恋と人','patent':'特許','animals':'動物','ai':'AI','brain':'脳','mind':'心','econ':'経済','chem':'化学','space':'宇宙'}
 path=lambda h:'/' if h=='new' else f'/a/{h[2:]}/' if h[:2]=='a-' else f'/guide/{h[2:]}/' if h[:2]=='g-' else f'/q/{h[2:]}/' if h[:2]=='q-' else f'/{h}/'
@@ -24,12 +29,12 @@ class H(SimpleHTTPRequestHandler):
 srv=ThreadingHTTPServer(('127.0.0.1',0),H);threading.Thread(target=srv.serve_forever,daemon=True).start();base=f'http://127.0.0.1:{srv.server_port}'
 def shell(k,t,d):
     e=html.escape;u=HOST+path(k);x=s.replace('<title>つかう論文</title>',f'<title>{e(t)}</title>\n<meta name="description" content="{e(d)}">\n<link rel="canonical" href="{u}">\n<meta property="og:title" content="{e(t)}"><meta property="og:description" content="{e(d)}"><meta property="og:url" content="{u}"><meta property="og:type" content="{"article" if k in ld else "website"}"><meta property="og:locale" content="ja_JP">'+(f'\n<script type="application/ld+json">{json.dumps(ld[k],ensure_ascii=False).replace("</","<"+chr(92)+"/")}</script>' if k in ld else ''))
-    return x.replace('<body',f'<body data-r="{k}"',1)
+    return x.replace('<!--HOME_COVER-->\n', home_cover if k=='new' else '').replace('<body',f'<body data-r="{k}"',1)
 s=s.replace('<title>つかう論文</title>','<title>つかう論文</title>\n'+'<meta name="google-site-verification" content="MmM3OGz9LIPxBOmE4jR8GdP4vACP_FrchZwBLT3W0sM">\n<script src="/assets/ga.js" defer></script>',1)
 assert s.count('<body')==1 and '<title>つかう論文</title>' in s
 bad=[]
 with sync_playwright() as p:
-    b=p.chromium.launch();g=b.new_page(viewport={'width':390,'height':844});g.on('pageerror',lambda e:bad.append(str(e)))
+    b=p.chromium.launch(executable_path=os.environ.get("CHROMIUM_BIN"));g=b.new_page(viewport={'width':390,'height':844});g.on('pageerror',lambda e:bad.append(str(e)))
     g.route('**/*',lambda q:q.continue_() if '127.0.0.1' in q.request.url else q.abort())
     for k,t,d in pages:
         dst=OUT+path(k);os.makedirs(dst,exist_ok=True);x=shell(k,t,d);open(dst+'index.html','w').write(x)
@@ -44,7 +49,7 @@ with sync_playwright() as p:
         if post:x=x.replace('<article id="post" hidden></article>','<article id="post">'+post+'</article>')
         open(dst+'index.html','w').write(x)
     b.close()
-os.makedirs(f'{OUT}/assets');open(f'{OUT}/assets/ga.js','w').write(open(f'{SRC}/ga.tpl.js').read().replace('__HOST__','ronbun.shiokonbu.com').replace('__TOOLS__','["bb","copy"]'))
+open(f'{OUT}/assets/ga.js','w').write(open(f'{SRC}/ga.tpl.js').read().replace('__HOST__','ronbun.shiokonbu.com').replace('__TOOLS__','["bb","copy"]'))
 css=re.search(r'<style>.*?</style>',s,re.S)[0];font=re.search(r'<link rel="stylesheet"[^>]*>',s)[0]
 os.makedirs(f'{OUT}/about');open(f'{OUT}/about/index.html','w').write('<!DOCTYPE html>\n<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><title>このサイトについて｜つかう論文</title><meta name="description" content="つかう論文の運営、記事の作り方、アクセス解析について。"><link rel="canonical" href="'+HOST+'/about/">'+'<meta name="google-site-verification" content="MmM3OGz9LIPxBOmE4jR8GdP4vACP_FrchZwBLT3W0sM">\n<script src="/assets/ga.js" defer></script>'+font+css+'<style>.ab{max-width:680px;margin:0 auto;padding:28px 22px 60px}.ab h2{font-size:21px;margin:40px 0 10px}.ab p{margin:0 0 14px}.ab ul{padding-left:1.2em}</style></head><body><main class="ab"><p><a href="/">つかう論文のトップへ</a></p><h1>このサイトについて</h1><p style="margin-top:20px">世界の研究をわかりやすく紹介し、使い方まで示す読みものです。個人（SHIOKONBU）が運営しています。</p><h2>記事の作り方</h2><p>AIが論文や大学の発表を読んで書いています。どこまで読んで確かめたかは、各記事の「確認」に書いています。専門家の監修は、まだ受けていません。</p><p>研究の紹介であり、診断や治療の案内ではありません。体や心の不調は、医療機関に相談してください。</p><h2>誤りの連絡</h2><p><a href="https://github.com/NORI-silver/ronbun-lp/issues">GitHubの連絡ページ</a>からお知らせください。公開の場なので、個人情報は書かないでください。</p>'+'<h2>アクセス解析について</h2><p>サイトをよくするために、Google LLC（アメリカ）のアクセス解析を使っています。</p><ul><li><b>送られる情報</b>：見たページのURL、直前に見たページ、道具を使った回数、ブラウザや端末の種類、IPアドレス、クッキーなどのID</li><li><b>送られない情報</b>：入力した文字や、選んだ項目の中身</li><li><b>使う目的</b>：見られたページや回数を集計し、内容を直すため</li><li><b>止め方</b>：<a href="https://tools.google.com/dlpage/gaoptout?hl=ja">Googleの無効化アドオン</a>か、ブラウザのクッキー設定で止められます</li></ul>'+'</main></body></html>')
 os.rmdir(f'{OUT}/_t')
