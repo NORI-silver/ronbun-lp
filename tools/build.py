@@ -9,9 +9,10 @@ arts=[a for a in json.load(open(f'{SRC}/articles.json')) if a['id'] not in HOLD 
 s=open(f'{SRC}/template.html').read()
 shutil.rmtree(OUT,ignore_errors=True);os.makedirs(OUT)
 os.makedirs(f'{OUT}/assets')
-for name in ('favicon.svg','favicon.ico','apple-touch-icon.png','research-cover.svg'):
-    dst=f'{OUT}/assets/{name}' if name=='research-cover.svg' else f'{OUT}/{name}'
-    shutil.copyfile(f'{SRC}/brand/{name}',dst)
+for name in ('favicon.svg','favicon.ico','apple-touch-icon.png'):
+    shutil.copyfile(f'{SRC}/brand/{name}',f'{OUT}/{name}')
+for name in os.listdir(f'{SRC}/brand'):
+    if name.startswith('hero-'):shutil.copyfile(f'{SRC}/brand/{name}',f'{OUT}/assets/{name}')
 home_cover=open(f'{SRC}/brand/home.html').read()
 os.makedirs(f'{OUT}/_t');open(f'{OUT}/articles.json','w').write(json.dumps(arts,ensure_ascii=False,separators=(',',':')))
 F={'new':'最新','odd':'ふしぎ','people':'恋と人','patent':'特許','animals':'動物','ai':'AI','brain':'脳','mind':'心','econ':'経済','chem':'化学','space':'宇宙'}

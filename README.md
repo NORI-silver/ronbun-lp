@@ -5,6 +5,7 @@ https://ronbun.shiokonbu.com の公開用ファイル。
 - 記事の元は `tools/src/articles.json`、見た目と特集は `tools/src/template.html`
 - 作り方：`python3 tools/build.py tools/src /tmp/ronbun-out` → 「問題なし」を確かめ、リポジトリ直下へ上書きコピー（playwright が要る）
 - 医療・獣医の内容、本文を照合していない論文は公開しない。このリポジトリは公開なので、元のファイルにも入れない（`HOLD` は消さない）
+- トップのキービジュアルは `tools/src/brand/hero-*.webp`（横長と、スマホ用の `hero-sp-*`）と `home.html`（2026-12-25 Nori「キービジュアルはこれにして」）
 - 1記事は、記事の節の配列 `more`（h見出し・p段落・t表など。`retrieval`・`comeback`・`sleep-debt` が手本）で厚くする。直したら `updated` を入れる
 - 「この研究で分からないこと」と「どこまで信じてよいか」を必ず書く。論文の文章は丸写ししない
 
