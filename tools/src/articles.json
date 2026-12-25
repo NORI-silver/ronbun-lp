@@ -352,10 +352,10 @@
   "trustText": "制度が何度も行き来したので、前後をくらべやすいのが強みです。入学者の名簿や人名録など、当時の記録を大量に使っています。一方、学術誌に載ったことは確認できておらず、これから数字が変わる可能性があります。約100年前の、男子だけの、ごく一部の学校の話です。",
   "url": "https://arxiv.org/abs/2402.04429",
   "checked": "公開されている論文（2025年11月の第4版）の本文と、経済産業研究所の日本語の解説で確認しました。付録は未確認です。",
-  "who": "森口千晶ほか",
+  "who": "森口千晶、成田悠輔、田中万理",
   "about": "一橋大学、米イェール大学、東京大学",
   "source": {
-   "authors": "Moriguchi, C., Narita, Y., Tanaka, M.",
+   "authors": "森口千晶（Chiaki Moriguchi）、成田悠輔（Yusuke Narita）、田中万理（Mari Tanaka）",
    "title": "Meritocracy and Its Discontents: Long-run Effects of Repeated School Admission Reforms",
    "journal": "arXiv:2402.04429（査読前の論文）",
    "date": "2025年11月"
@@ -533,7 +533,7 @@
   "trustText": "視線、表情、体の変化を同時に測った、ていねいな実験です。ただし、心拍がそろったから好きになったのか、好きだからそろったのかは分かりません。オランダの若い男女、短い時間の出会いだけの結果です。",
   "url": "https://doi.org/10.1038/s41562-021-01197-3",
   "checked": "ライデン大学が公開している論文の本文で確認しました。",
-  "who": "エリスカ・プロハースコヴァー、マリスカ・クレットほか",
+  "who": "エリスカ・プロハースコヴァー、エリオ・シャック＝シー、フリーデリケ・ベーレンス、ダニエル・リンド、マリスカ・クレット",
   "about": "オランダ・ライデン大学",
   "source": {
    "authors": "Prochazkova, E., Sjak-Shie, E., Behrens, F., Lindh, D., Kret, M. E.",
@@ -833,10 +833,10 @@
   "trustText": "回数がとても多く、結果の向きは確かです。ただし、参加者は「同じ面が出やすい」という予想を知っていました。わざと操作した可能性は低いと研究者は見ていますが、ゼロとは言えません。",
   "url": "https://arxiv.org/abs/2310.04153",
   "checked": "公開されている論文の本文で確認しました。",
-  "who": "フランティシェク・バルトシュほか",
+  "who": "フランティシェク・バルトシュ、アレクサンドラ・サラフォグルー、エリック＝ヤン・ワーゲンメイカーズ（著者50人）",
   "about": "オランダ・アムステルダム大学を中心とする約50人のチーム",
   "source": {
-   "authors": "Bartoš, F., Sarafoglou, A., Godmann, H. R., et al.",
+   "authors": "František Bartoš, Alexandra Sarafoglou, Henrik R. Godmann, Amir Sahrani, David Klein Leunk, Pierre Y. Gui, David Voss, Kaleem Ullah, Malte J. Zoubek, Franziska Nippold, Frederik Aust, Felipe F. Vieira, Chris-Gabriel Islam, Anton J. Zoubek, Sara Shabani, Jonas Petter, Ingeborg B. Roos, Adam Finnemann, Aaron B. Lob, Madlen F. Hoffstadt, Jason Nak, Jill de Ron, Koen Derks, Karoline Huth, Sjoerd Terpstra, Thomas Bastelica, Magda Matetovici, Vincent L. Ott, Andreea S. Zetea, Katharina Karnbach, Michelle C. Donzallaz, Arne John, Roy M. Moore, Franziska Assion, Riet van Bork, Theresa E. Leidinger, Xiaochang Zhao, Adrian Karami Motaghi, Ting Pan, Hannah Armstrong, Tianqi Peng, Mara Bialas, Joyce Y.-C. Pang, Bohan Fu, Shujun Yang, Xiaoyi Lin, Dana Sleiffer, Miklos Bognar, Balazs Aczel, Eric-Jan Wagenmakers",
    "title": "Fair coins tend to land on the same side they started: Evidence from 350,757 flips",
    "journal": "Journal of the American Statistical Association",
    "date": "2025年"
@@ -988,10 +988,10 @@
   "trustText": "同じ牛で3つの条件を入れ替えてくらべた、筋のよい実験です。ただし、6頭、1つの牧場、合わせて9日間の結果です。論文は2020年に、表の数字の一部が訂正されています。この記事は訂正後も変わらない数字だけを使っています。",
   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6776349/",
   "checked": "論文の本文と、2020年の訂正のお知らせで確認しました。",
-  "who": "児嶋朋貴、大石風人、広岡博之ほか",
+  "who": "兒嶋朋貴、大石風人、松原靖、内山雄紀、福島宜彦、青木直人、佐藤精、増田達明、上田淳一、廣岡博之、木野勝敏",
   "about": "愛知県農業総合試験場、京都大学",
   "source": {
-   "authors": "Kojima, T., Oishi, K., Matsubara, Y., et al.",
+   "authors": "Tomoki Kojima, Kazato Oishi, Yasushi Matsubara, Yuki Uchiyama, Yoshihiko Fukushima, Naoto Aoki, Say Sato, Tatsuaki Masuda, Junichi Ueda, Hiroyuki Hirooka, Katsutoshi Kino",
    "title": "Cows painted with zebra-like striping can avoid biting fly attack",
    "journal": "PLOS ONE, 14(10), e0223447",
    "date": "2019年10月"
@@ -1042,7 +1042,7 @@
     ],
     "s": [
      [
-      "Kojimaほか（2019年）",
+      "2019年の論文",
       "https://pmc.ncbi.nlm.nih.gov/articles/PMC6776349/"
      ],
      [
@@ -1147,10 +1147,10 @@
   "trustText": "ねらった通り道だけを弱めて確かめた点が強みです。ただし、サルの実験です。人で同じ仕組みがどこまで働くかは、これからの研究です。",
   "url": "https://ashbi.kyoto-u.ac.jp/news_research/21584/",
   "checked": "京都大学の発表で確認しました。論文の本文は未確認です。",
-  "who": "雨森賢一ほか",
+  "who": "オ・ジョンミン、雨森智子、井上謙一、木村慧、高田昌彦、雨森賢一",
   "about": "京都大学ヒト生物学高等研究拠点",
   "source": {
-   "authors": "Oh, J. N., Amemori, S., Inoue, K., Kimura, K., Takada, M., Amemori, K.",
+   "authors": "Jungmin Oh, Satoko Amemori, Ken-ichi Inoue, Kei Kimura, Masahiko Takada, Ken-ichi Amemori",
    "title": "Motivation under aversive conditions is regulated by a striatopallidal pathway in primates",
    "journal": "Current Biology",
    "date": "2026年1月"
@@ -1414,7 +1414,7 @@
   "trustText": "長い調査と実験の両方で、同じ傾向が出ています。ただし、続き具合は主に本人の申告です。",
   "url": "https://news.cornell.edu/node/331207",
   "checked": "コーネル大学の発表で確認しました。論文の本文は未確認です。",
-  "who": "ケイトリン・ウーリー、アイェレット・フィッシュバックほか",
+  "who": "ケイトリン・ウーリー、ローラ・ジュルジュ、アイェレット・フィッシュバック",
   "about": "米コーネル大学、シカゴ大学。やる気の研究の第一人者",
   "source": {
    "authors": "Woolley, K., Giurge, L. M., Fishbach, A.",
@@ -1504,10 +1504,10 @@
   "trustText": "くじ引きで分け、入館の記録で回数を数えた、とても強い研究です。ただし、4週間が終わったあとも効果が残ったプログラムは8%だけでした。ジム以外で同じになるかも分かりません。",
   "url": "https://penntoday.upenn.edu/news/wharton-study-best-ways-boost-workout-habits",
   "checked": "大学の発表と、論文の要旨で確認しました。",
-  "who": "ケイティ・ミルクマン、アンジェラ・ダックワースほか",
+  "who": "ケイティ・ミルクマン、デナ・グロメット、アンジェラ・ダックワース（著者43人）",
   "about": "米ペンシルベニア大学。行動を変える研究の第一人者",
   "source": {
-   "authors": "Milkman, K. L., Gromet, D., Ho, H., et al., Duckworth, A. L.",
+   "authors": "Katherine L. Milkman, Dena Gromet, Hung Ho, Joseph S. Kay, Timothy W. Lee, Pepi Pandiloski, Yeji Park, Aneesh Rai, Max Bazerman, John Beshears, Lauri Bonacorsi, Colin Camerer, Edward Chang, Gretchen Chapman, Robert Cialdini, Hengchen Dai, Lauren Eskreis-Winkler, Ayelet Fishbach, James J. Gross, Samantha Horn, Alexa Hubbard, Steven J. Jones, Dean Karlan, Tim Kautz, Erika Kirgios, Joowon Klusowski, Ariella Kristal, Rahul Ladhania, George Loewenstein, Jens Ludwig, Barbara Mellers, Sendhil Mullainathan, Silvia Saccardo, Jann Spiess, Gaurav Suri, Joachim H. Talloen, Jamie Taxer, Yaacov Trope, Lyle Ungar, Kevin G. Volpp, Ashley Whillans, Jonathan Zinman, Angela L. Duckworth",
    "title": "Megastudies improve the impact of applied behavioural science",
    "journal": "Nature, 600, 478–483",
    "date": "2021年12月"
@@ -1573,7 +1573,7 @@
     ],
     "s": [
      [
-      "Lallyほか（2010年）習慣ができるまで",
+      "2010年の論文：習慣ができるまで",
       "https://core.ac.uk/download/70653523.pdf"
      ],
      [
@@ -1604,7 +1604,7 @@
     ],
     "s": [
      [
-      "Singhほか（2024年）習慣の研究のまとめ",
+      "2024年の論文：習慣の研究のまとめ",
       "https://pmc.ncbi.nlm.nih.gov/articles/PMC11641623/"
      ]
     ]
@@ -1745,7 +1745,7 @@
   "trustText": "偽の練習をした人たちと比べ、脳の画像でも確かめています。ただし、健康な若い人が数十人で、仕事や暮らしに役立つかは調べていません。",
   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10810759/",
   "checked": "論文の本文で確認しました。",
-  "who": "ニコル・ウェンデロートほか",
+  "who": "サラ・マイスナー、マルク・ベヒンガー、サンネ・キッケルト、ジェニー・イムホフ、シルビア・ミッスラ、マヌエル・カロ・ドミンゲス、ニコル・ウェンデロート",
   "about": "スイス連邦工科大学チューリヒ校",
   "source": {
    "authors": "Meissner, S. N., Bächinger, M., Kikkert, S., Imhof, J., Missura, S., Carro Dominguez, M., Wenderoth, N.",
@@ -1797,10 +1797,10 @@
   "trustText": "1つの呼吸法あたり20〜30人ほどの小さな研究で、本当に毎日できたかは自己申告です。著者の1人は、使った計測器の会社の顧問になっています。",
   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9873947",
   "checked": "論文の本文で確認しました。",
-  "who": "デイビッド・シュピーゲル、アンドリュー・ヒューバーマンほか",
+  "who": "メリス・ユルマズ・バルバン、エリック・ネリ、マヌエラ・コゴン、ララ・ウィード、ビタ・ヌーリアニ、ブイル・ジョー、ゲイリー・ホール、ジェイミー・ザイツァー、デイビッド・シュピーゲル、アンドリュー・ヒューバーマン",
   "about": "米スタンフォード大学",
   "source": {
-   "authors": "Balban, M. Y., Neri, E., Kogon, M. M., et al., Spiegel, D., Huberman, A. D.",
+   "authors": "Melis Yilmaz Balban, Eric Neri, Manuela M. Kogon, Lara Weed, Bita Nouriani, Booil Jo, Gary Holl, Jamie M. Zeitzer, David Spiegel, Andrew D. Huberman",
    "title": "Brief structured respiration practices enhance mood and reduce physiological arousal",
    "journal": "Cell Reports Medicine, 4(1), 100895",
    "date": "2023年1月"
@@ -1845,10 +1845,10 @@
   "trustText": "多くの研究で同じ傾向が出ています。ただし、健康な大人が研究室で写真を見たときの結果が中心で、実際の人間関係で同じように効くとは限りません。",
   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4193464",
   "checked": "論文の本文で確認しました。",
-  "who": "ケビン・オクスナーほか",
+  "who": "ジェイソン・ビューレ、ジェニファー・シルバーズ、トア・ウェイジャー、リチャード・ロペス、チュクウディ・オニェメクウ、ヘディ・コーバー、ヨッヘン・ウェーバー、ケビン・オクスナー",
   "about": "米コロンビア大学。感情を調整する脳の研究の第一人者",
   "source": {
-   "authors": "Buhle, J. T., Silvers, J. A., Wager, T. D., et al., Ochsner, K. N.",
+   "authors": "Jason T. Buhle, Jennifer A. Silvers, Tor D. Wager, Richard Lopez, Chukwudi Onyemekwu, Hedy Kober, Jochen Weber, Kevin N. Ochsner",
    "title": "Cognitive Reappraisal of Emotion: A Meta-Analysis of Human Neuroimaging Studies",
    "journal": "Cerebral Cortex, 24(11), 2981–2990",
    "date": "2013年6月"
@@ -1885,10 +1885,10 @@
   "trustText": "比べる相手を置いた点は強みですが、人数がとても少なく、大きな病院にある装置が必要です。",
   "url": "https://www.repository.cam.ac.uk/handle/1810/268160",
   "checked": "要旨と、大学が公開している原稿の一部で確認しました。",
-  "who": "レイモンド・チャンほか",
+  "who": "Zhi Li、Chen-yuan Zhang、Jia Huang、Yi Wang、Chao Yan、Ke Li、Ya-wei Zeng、Zhen Jin、エリック・チャン、Li Su、レイモンド・チャン",
   "about": "中国科学院心理研究所、英ケンブリッジ大学など",
   "source": {
-   "authors": "Li, Z., Zhang, C., Huang, J., et al., Chan, R. C. K.",
+   "authors": "Zhi Li, Chen-yuan Zhang, Jia Huang, Yi Wang, Chao Yan, Ke Li, Ya-wei Zeng, Zhen Jin, Eric F. C. Cheung, Li Su, Raymond C. K. Chan",
    "title": "Improving motivation through real-time fMRI-based self-regulation of the nucleus accumbens",
    "journal": "Neuropsychology, 32(6), 764–776",
    "date": "2018年9月"
@@ -1990,10 +1990,10 @@
   "trustText": "信号を止めると学べなくなることまで確かめた点が強みです。人の脳でも同じかどうかは、まだ分かりません。",
   "url": "https://news.mit.edu/2026/study-may-explain-how-adult-brain-can-learn-new-information-quickly-1223",
   "checked": "マサチューセッツ工科大学の発表で確認しました。論文の本文は未確認です。",
-  "who": "マーク・ハーネットほか",
+  "who": "コートニー・イェーガー、ラウル・モヒカ・ソト＝アルボルス、マーク・ハーネット",
   "about": "米マサチューセッツ工科大学マクガバン脳研究所",
   "source": {
-   "authors": "Yaeger, C., Mojica Soto-Albors, R., Harnett, M., et al.",
+   "authors": "Courtney Yaeger, Raúl Mojica Soto-Albors, Mark Harnett（大学の発表に名前がある3人。論文の著者全員の名前は、まだ確認できていません）",
    "title": "Dendritic plateau potentials drive rapid plasticity and learning in the neocortex",
    "journal": "Nature",
    "date": "2026年12月"
@@ -2029,10 +2029,10 @@
   "trustText": "人の細胞を直接調べ、別々の2つのデータで同じ結果が出ています。ただし、てんかんの患者で、写真の記憶だけを調べたものです。",
   "url": "https://www.sciencedaily.com/releases/2026/12/261202080920.htm",
   "checked": "研究機関の発表を載せた記事で確認しました。論文の本文は未確認です。",
-  "who": "ウエリ・ルティスハウザーほか",
+  "who": "ジアヤン・シャオ、ジョナサン・ダウメ、ユセフ・サリムプール、ナタリア・クリレンコ、クレイトン・モッシャー、ウィリアム・アンダーソン、タウフィク・ヴァリアンテ、アダム・ママラク、ウエリ・ルティスハウザー",
   "about": "米シーダーズ・サイナイ医療センター",
   "source": {
-   "authors": "Xiao, J., Daume, J., Salimpour, Y., et al., Rutishauser, U.",
+   "authors": "Jiayang Xiao, Jonathan Daume, Yousef Salimpour, Natalia Kurilenko, Clayton Mosher, William S. Anderson, Taufik A. Valiante, Adam N. Mamelak, Ueli Rutishauser",
    "title": "Stimulus-specific recruitment of human amygdala neurons predicts episodic memory encoding success",
    "journal": "Nature Neuroscience",
    "date": "2026年12月"
@@ -2081,10 +2081,10 @@
   "trustText": "数は最大級です。ただし、元気だから動ける、という逆の関係を分けられません。研究者も「傾向であって、指示ではない」としています。",
   "url": "https://dogagingproject.org/factors-associated-with-longevity-in-companion-dogs-initial-findings-from-dap",
   "checked": "研究チームの解説と、獣医師向け専門誌の記事で確認しました。論文の本文は未確認です。",
-  "who": "ウェイシュエ・チウほか",
+  "who": "ウェイシュエ・チウ、マシュー・ダンバー、アシュリー・グリーニア、ガン・ハン、ベンジャミン・ハリソン、アンバー・カイザー、ポール・リトウィン、ダニエル・プロミスロウ、ケイト・クリービー、ドッグ・エイジング・プロジェクト",
   "about": "米テキサスA&M大学、ドッグ・エイジング・プロジェクト",
   "source": {
-   "authors": "Chiu, W. A., Dunbar, M. D., Greenier, A., et al., Promislow, D. E. L., Creevy, K. E.",
+   "authors": "Weihsueh A. Chiu, Matthew D. Dunbar, Ashlee Greenier, Gang Han, Benjamin R. Harrison, Amber J. Keyser, Paul E. Litwin, The Dog Aging Project Consortium, Daniel E. L. Promislow, Kate E. Creevy",
    "title": "Factors associated with longevity in companion dogs: initial findings from the Dog Aging Project",
    "journal": "GeroScience",
    "date": "2026年10月"
@@ -2131,10 +2131,10 @@
   "trustText": "一流の科学誌に載った大規模な研究です。ただし、目印の減少が老いの原因なのか、老いた結果なのかは、まだ分かっていません。",
   "url": "https://www.eurekalert.org/news-releases/1146795",
   "checked": "アリゾナ州立大学の発表で確認しました。論文の本文は未確認です。",
-  "who": "ノア・スナイダー＝マクラーほか",
+  "who": "ブレイズ・マリナー、ブリアナ・マッコイ、ノア・スナイダー＝マクラー（著者22人）",
   "about": "米アリゾナ州立大学、ドッグ・エイジング・プロジェクト",
   "source": {
-   "authors": "Mariner, B., McCoy, B. M., et al., Snyder-Mackler, N.",
+   "authors": "Blaise L. Mariner, Brianah M. McCoy, Ashlee Greenier, Layla Brassington, Elizabeth Slikas, Christine Adjangba, Claire Cheng, Abbey Marye, Benjamin R. Harrison, Tal Bamberger, Yadid Algavi, Efrat Muller, Adam Harris, Emily Rout, Cindy Reichel, Vista Sohrab, The Dog Aging Project Consortium, Elinor Karlsson, Joshua M. Akey, Anne C. Avery, Elhanan Borenstein, Daniel E. L. Promislow, Noah Snyder-Mackler",
    "title": "Epigenetic aging and transposon dysregulation reflect size-related lifespan compression in dogs",
    "journal": "Science",
    "date": "2026年10月"
@@ -2181,7 +2181,7 @@
   "trustText": "くじ引きで分けた点は強みです。ただし、時間の比較は作業を終えた人だけのもので、できばえの差は確認できていません。専門家の審査を受ける前の公開論文とみられます。",
   "url": "https://arxiv.org/abs/2609.26725",
   "checked": "論文の要旨で確認しました。",
-  "who": "レミー・スチュワートほか",
+  "who": "レミー・スチュワート、オラボデ・アニセ、アンドリュー・ホーガン、オーガスタス・グリフィン",
   "about": "論文投稿サイト arXiv で公開",
   "source": {
    "authors": "Stewart, R., Anise, O., Hogan, A., Griffin, A.",
@@ -2233,11 +2233,11 @@
   "trustText": "距離は光の分析で確かめられています。ただし見つかったのは1つで、本当にブラックホールがあるかは、これからの観測で調べます。",
   "url": "https://www.sciencedaily.com/releases/2026/12/261214013820.htm",
   "checked": "研究機関の発表を載せた記事で確認しました。論文の本文は未確認です。",
-  "who": "タクミ・S・タナカ、ジョン・シルバーマンほか",
+  "who": "タクミ・S・タナカ、ホリス・エイキンス、ジョン・シルバーマン（著者61人）",
   "about": "東京大学カブリ数物連携宇宙研究機構",
   "source": {
-   "authors": "Tanaka, T. S., Silverman, J. D., et al.",
-   "title": "（論文名は未確認）DOI: 10.3847/2041-8213/aebc8d",
+   "authors": "Takumi S. Tanaka, Hollis B. Akins, John D. Silverman, Caitlin M. Casey, Ezequiel Treister, Manuel Aravena, Yuichi Harikane, Benny Trakhtenbrot, Kohei Inayoshi, Kazuhiro Shimasaku, Maximilien Franco, Seiji Fujimoto, Mingyu Li, Hiroya Umeda, Jan-Torge Schindler, Akio K. Inoue, Jean-Baptiste Billand, Darshan Kakkad, Xuheng Ding, Steven L. Finkelstein, Michaela Hirschmann, Z. Ghaffari, Andrew J. Battisti, Lauro Moscardini, Nicole E. Drakos, Rasha M. Samir, Jeyhan S. Kartaltepe, Qinyue Fei, Ming-Yang Zhuang, Olivier Ilbert, Wuji Wang, Rafael C. Arango-Toro, Hiddo S. B. Algera, Greta Toni, Junya Arita, Kei Ito, Ghassem Gozaliasl, Dale D. Kocevski, Yunjing Wu, Masafusa Onoue, Marc Huertas-Company, Yiyang Zhang, Jason Rhodes, Andreas L. Faisst, Zihao Li, Crystal L. Martin, Makoto Ando, Vasily Kokorev, Sophie L. Newman, Can Xu, Suin Matsui, Jialai Wang, Carter Flayhart, Hossein Hatamnia, Ali Ahmad Khostovan, Ronaldo Laishram, Felix Martinez, David B. Sanders, Sune Toft, Francesco Valentino, Jorge Zavala",
+   "title": "EMBER: A Little Red Dot Candidate at z_spec = 10.36 in the Seed Black Hole Era",
    "journal": "The Astrophysical Journal Letters, 1012(2), L27",
    "date": "2026年"
   }
@@ -2281,7 +2281,7 @@
   "trustText": "生まれたときから追った点が強みです。ただし、くじ引きで分けたものではなく、同じ親の子犬どうしが似る影響も大きいため、過ごし方だけが原因とは言えません。",
   "url": "https://avmajournals.avma.org/view/journals/ajvr/73/6/ajvr.73.6.838.xml",
   "checked": "要旨と論文の公開部分で確認しました。",
-  "who": "ランディ・クロントヴェイトほか",
+  "who": "ランディ・クロントヴェイト、アーネ・ネートヴェット、ベンテ・セーヴィク、エリック・ロプスタ、カトリーネ・トランゲルード",
   "about": "ノルウェー獣医科大学",
   "source": {
    "authors": "Krontveit, R. I., Nødtvedt, A., Sævik, B. K., Ropstad, E., Trangerud, C.",
@@ -2333,7 +2333,7 @@
   "trustText": "数の多さが強みです。ただし、1回の質問への答えなので、どちらが原因かは分かりません。飼い主の見立てによる判断で、診断ではありません。",
   "url": "https://www.nature.com/articles/s41598-022-15837-9",
   "checked": "要旨と論文の公開部分で確認しました。",
-  "who": "サラ・ヤーボロウほか",
+  "who": "サラ・ヤーボロウ、アネット・フィッツパトリック、スティーブン・シュワルツ、ドッグ・エイジング・プロジェクト",
   "about": "米ワシントン大学、ドッグ・エイジング・プロジェクト",
   "source": {
    "authors": "Yarborough, S., Fitzpatrick, A., Schwartz, S. M., Dog Aging Project Consortium",
@@ -2383,10 +2383,10 @@
   "trustText": "数の多い調査ですが、元気な犬ほど仲間と過ごしやすい、という逆の可能性もあります。答えたのは飼い主です。",
   "url": "https://academic.oup.com/emph/article/11/1/187/7161464",
   "checked": "論文の公開部分と大学の発表で確認しました。",
-  "who": "ブリアナ・マッコイ、ノア・スナイダー＝マクラーほか",
+  "who": "ブリアナ・マッコイ、レイラ・ブラッシントン、ケリー・ジン、グリア・ドルビー、サンディ・シュレーガー、デビン・コリンズ、マシュー・ダンバー、オードリー・ルプル、ノア・スナイダー＝マクラー、ドッグ・エイジング・プロジェクト",
   "about": "米アリゾナ州立大学、ドッグ・エイジング・プロジェクト",
   "source": {
-   "authors": "McCoy, B. M., Brassington, L., Jin, K., et al., Snyder-Mackler, N.",
+   "authors": "Brianah M. McCoy, Layla Brassington, Kelly Jin, Greer A. Dolby, Sandi Shrager, Devin Collins, Matthew Dunbar, Dog Aging Project Consortium, Audrey Ruple, Noah Snyder-Mackler",
    "title": "Social determinants of health and disease in companion dogs: a cohort study from the Dog Aging Project",
    "journal": "Evolution, Medicine, and Public Health, 11(1), 187–201",
    "date": "2023年5月"
@@ -2517,7 +2517,7 @@
     ],
     "s": [
      [
-      "Yangほか（2021年）教室でのテスト効果のまとめ",
+      "2021年の論文：教室でのテスト効果のまとめ",
       "https://gwern.net/docs/spacedrepetition/2021-yang.pdf"
      ]
     ]
@@ -2546,7 +2546,7 @@
     ],
     "s": [
      [
-      "Cepedaほか（2008年）復習の間隔",
+      "2008年の論文：復習の間隔",
       "https://pubmed.ncbi.nlm.nih.gov/19076480/"
      ]
     ]
@@ -2672,7 +2672,7 @@
   "trustText": "生活をすべて管理した、信頼できる実験です。ただし21〜38歳の健康な人が対象で、必要な睡眠時間には個人差があります。",
   "url": "https://www.semanticscholar.org/paper/The-cumulative-cost-of-additional-wakefulness:-on-Dongen-Maislin/1859697f2f65b93c91e54e985e61f14e8a185c0b",
   "checked": "要旨と論文の公開部分で確認しました。",
-  "who": "ハンス・ヴァン・ドンゲン、デイビッド・ディンジスほか",
+  "who": "ハンス・ヴァン・ドンゲン、グレッグ・メイズリン、ジャネット・マリントン、デイビッド・ディンジス",
   "about": "米ペンシルベニア大学。睡眠不足と脳の働きの研究の第一人者",
   "source": {
    "authors": "Van Dongen, H. P. A., Maislin, G., Mullington, J. M., Dinges, D. F.",
@@ -2752,7 +2752,7 @@
     ],
     "s": [
      [
-      "Kitamuraほか（2016年）隠れた睡眠不足",
+      "2016年の論文：隠れた睡眠不足",
       "https://link.springer.com/10.1038/srep35812"
      ],
      [
@@ -2770,11 +2770,11 @@
     ],
     "s": [
      [
-      "Yamazakiほか（2021年）寝不足からの回復",
+      "2021年の論文：寝不足からの回復",
       "https://pmc.ncbi.nlm.nih.gov/articles/PMC8274462"
      ],
      [
-      "Kitamuraほか（2016年）隠れた睡眠不足",
+      "2016年の論文：隠れた睡眠不足",
       "https://link.springer.com/10.1038/srep35812"
      ]
     ]
@@ -2935,7 +2935,7 @@
   "trustText": "脳の中の物質まで測った点が新しい研究です。ただし40人と少なく、物質がたまったことが疲れの原因だと証明したわけではありません。別のチームによる確認が必要です。",
   "url": "https://www.cell.com/current-biology/fulltext/S0960-9822(22)01111-3",
   "checked": "論文の公開部分と解説記事で確認しました。",
-  "who": "マティアス・ペシグリオーネほか",
+  "who": "アントニウス・ヴィーラー、フランチェスカ・ブランゾリ、アイザック・アダニェグ、ファニー・モシェル、マティアス・ペシグリオーネ",
   "about": "仏パリ脳研究所。やる気と疲れの脳科学で知られる",
   "source": {
    "authors": "Wiehler, A., Branzoli, F., Adanyeguh, I., Mochel, F., Pessiglione, M.",
@@ -2987,7 +2987,7 @@
   "trustText": "同じ人を前と後で比べた点が強みです。ただし参加者は男性だけで、数も多くありません。脳の場所が増えることと、暮らし全体で賢くなることは別の話です。",
   "url": "https://www.cell.com/fulltext/S0960-9822(11)01267-X",
   "checked": "論文の公開部分と大学の発表の報道で確認しました。",
-  "who": "エレノア・マグワイアほか",
+  "who": "キャサリン・ウーレット、エレノア・マグワイア",
   "about": "英ユニバーシティ・カレッジ・ロンドン。記憶と海馬の研究で世界的に知られる",
   "source": {
    "authors": "Woollett, K., Maguire, E. A.",
@@ -3037,10 +3037,10 @@
   "trustText": "くじ引きで分け、14年かけて一生を追った貴重な実験です。ただし48頭、1犬種だけの結果で、研究したのはペットフード会社（ピュリナ）です。比べる組の犬は太りぎみでした。",
   "url": "https://doi.org/10.2460/javma.2002.220.1315",
   "checked": "要旨と、研究チームによる後年のまとめ論文で確認しました。",
-  "who": "リチャード・キーリー、デニス・ローラーほか",
+  "who": "リチャード・キーリー、デニス・ローラー、ジョアン・バラム、サンドラ・マンツ、ダリル・ビエリー、エリザベス・グリーリー、ジョージ・ラスト、マリアンジェラ・セグレ、ゲイル・スミス、ハワード・ストウ",
   "about": "ネスレ・ピュリナ、ペンシルベニア大学などの共同研究。犬の食事と寿命の研究の基準になっている",
   "source": {
-   "authors": "Kealy, R. D., Lawler, D. F., Ballam, J. M., et al.",
+   "authors": "Richard D. Kealy, Dennis F. Lawler, Joan M. Ballam, Sandra L. Mantz, Darryl N. Biery, Elizabeth H. Greeley, George Lust, Mariangela Segre, Gail K. Smith, Howard D. Stowe",
    "title": "Effects of diet restriction on life span and age-related changes in dogs",
    "journal": "Journal of the American Veterinary Medical Association, 220(9), 1315–1320",
    "date": "2002年5月"
@@ -3133,7 +3133,7 @@
   "trustText": "就職などの調査は「一緒に起きていた」ことを示すもので、空想が原因とは言い切れません。ただし、くじ引きで分けた実験でも活力の低下が確かめられています。",
   "url": "https://wp.nyu.edu/motivationlab/wp-content/uploads/sites/6235/2019/02/oettingen-mayer-2002-the-motivating-function-of-thinking-about-the-future.pdf",
   "checked": "論文の一部と、続きの実験（Kappes、Oettingen、2011）の要旨で確認しました。",
-  "who": "ガブリエル・エッティンゲンほか",
+  "who": "ガブリエル・エッティンゲン、ドリス・マイヤー",
   "about": "米ニューヨーク大学、独ハンブルク大学。「前向き思考の落とし穴」の研究の第一人者",
   "source": {
    "authors": "Oettingen, G., Mayer, D.",
@@ -3181,8 +3181,8 @@
   "trustText": "多くの国の大きな調査にもとづいています。ただし、同じ人を長く追ったものではなく、なぜ若者の状態が悪くなったかは、この論文だけでは分かりません。",
   "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0327858",
   "checked": "論文の公開部分と、著者による解説で確認しました。",
-  "who": "デイビッド・ブランチフラワーほか",
-  "about": "米ダートマス大学。幸福の経済学を代表する研究者",
+  "who": "デイビッド・ブランチフラワー、アレックス・ブライソン、シャオウェイ・シュー",
+  "about": "ブランチフラワーは米ダートマス大学の経済学者。幸福の経済学を代表する研究者",
   "source": {
    "authors": "Blanchflower, D. G., Bryson, A., Xu, X.",
    "title": "The declining mental health of the young and the global disappearance of the unhappiness hump shape in age",
@@ -3231,7 +3231,7 @@
   "trustText": "調べた数が非常に多く、信頼できます。ただし、急成長した会社はごくわずかで、45歳で始めれば成功するという意味ではありません。米国の、人を雇う会社の話で、1人で営む事業は対象外です。",
   "url": "https://pubs.aeaweb.org/doi/pdfplus/10.1257/aeri.20180582",
   "checked": "要旨と論文の公開部分で確認しました。",
-  "who": "ピエール・アズレー、ベンジャミン・ジョーンズほか",
+  "who": "ピエール・アズレー、ベンジャミン・ジョーンズ、J・ダニエル・キム、ハビエル・ミランダ",
   "about": "米MIT、ノースウェスタン大学。科学と起業の研究で世界的に知られる",
   "source": {
    "authors": "Azoulay, P., Jones, B. F., Kim, J. D., Miranda, J.",
@@ -3270,7 +3270,7 @@
   "trustText": "くじ引きで効果を確かめた点が大きな強みです。ただし、対象は20ほどの工場で、インドの大きな繊維会社に限られます。日本の会社や小さな事業で、同じだけ伸びるとは限りません。",
   "url": "https://poverty-action.org/sites/default/files/publications/Does-Management-Matter-Evidence-from-India-Bloom-et-al-2013.pdf",
   "checked": "論文の公開部分で確認しました。",
-  "who": "ニコラス・ブルームほか",
+  "who": "ニコラス・ブルーム、ベン・アイファート、アプラジット・マハジャン、デイビッド・マッケンジー、ジョン・ロバーツ",
   "about": "米スタンフォード大学。世界の企業の「経営の質」を測る研究の第一人者",
   "source": {
    "authors": "Bloom, N., Eifert, B., Mahajan, A., McKenzie, D., Roberts, J.",
@@ -3374,8 +3374,8 @@
   "url": "https://www.pnas.org/doi/10.1073/pnas.2208661120",
   "checked": "論文の公開部分と大学の発表で確認しました。",
   "prize": "ノーベル賞受賞者",
-  "who": "ダニエル・カーネマンほか",
-  "about": "2002年ノーベル経済学賞。人の判断のくせを明らかにし、行動経済学の土台を築いた",
+  "who": "マシュー・キリングズワース、ダニエル・カーネマン、バーバラ・メラーズ",
+  "about": "カーネマンは2002年ノーベル経済学賞。人の判断のくせを明らかにし、行動経済学の土台を築いた",
   "source": {
    "authors": "Killingsworth, M. A., Kahneman, D., Mellers, B.",
    "title": "Income and emotional well-being: A conflict resolved",
@@ -3425,8 +3425,8 @@
   "url": "https://www.nature.com/articles/s44221-023-00103-7",
   "checked": "要旨と、研究室が公開している論文で確認しました。",
   "prize": "ノーベル賞受賞者",
-  "who": "オマー・ヤギーほか",
-  "about": "米カリフォルニア大学バークレー校。2025年ノーベル化学賞",
+  "who": "ウチョル・ソン、ジーリン・ジェン、アリ・アラワディ、オマー・ヤギー",
+  "about": "米カリフォルニア大学バークレー校。ヤギーは2025年ノーベル化学賞",
   "source": {
    "authors": "Song, W., Zheng, Z., Alawadhi, A. H., Yaghi, O. M.",
    "title": "MOF water harvester produces water from Death Valley desert air in ambient sunlight",
@@ -3475,7 +3475,7 @@
   "trustText": "実際の職場の大きなデータで、専門家の審査も通っています。ただし、1つの会社の問い合わせ対応だけの結果です。ほかの仕事でも同じとは限らず、給料や雇用がどうなるかは調べていません。",
   "url": "https://academic.oup.com/qje/article/140/2/889/7990658",
   "checked": "要旨と論文の公開部分で確認しました。",
-  "who": "エリック・ブリニョルフソンほか",
+  "who": "エリック・ブリニョルフソン、ダニエル・リー、リンジー・レイモンド",
   "about": "米スタンフォード大学。デジタル技術と経済の研究で世界的に知られる",
   "source": {
    "authors": "Brynjolfsson, E., Li, D., Raymond, L.",
@@ -3526,10 +3526,10 @@
   "url": "https://www.nature.com/articles/s41586-021-03819-2",
   "checked": "論文の公開部分とノーベル財団の解説で確認しました。",
   "prize": "ノーベル賞受賞者",
-  "who": "ジョン・ジャンパー、デミス・ハサビスほか",
-  "about": "グーグル・ディープマインド。2024年ノーベル化学賞",
+  "who": "ジョン・ジャンパー、リチャード・エバンス、デミス・ハサビス（著者34人）",
+  "about": "グーグル・ディープマインド。ハサビスとジャンパーは2024年ノーベル化学賞",
   "source": {
-   "authors": "Jumper, J., Evans, R., Pritzel, A., et al., Kohli, P., Hassabis, D.",
+   "authors": "John Jumper, Richard Evans, Alexander Pritzel, Tim Green, Michael Figurnov, Olaf Ronneberger, Kathryn Tunyasuvunakool, Russ Bates, Augustin Žídek, Anna Potapenko, Alex Bridgland, Clemens Meyer, Simon A. A. Kohl, Andrew J. Ballard, Andrew Cowie, Bernardino Romera-Paredes, Stanislav Nikolov, Rishub Jain, Jonas Adler, Trevor Back, Stig Petersen, David Reiman, Ellen Clancy, Michal Zielinski, Martin Steinegger, Michalina Pacholska, Tamas Berghammer, Sebastian Bodenstein, David Silver, Oriol Vinyals, Andrew W. Senior, Koray Kavukcuoglu, Pushmeet Kohli, Demis Hassabis",
    "title": "Highly accurate protein structure prediction with AlphaFold",
    "journal": "Nature, 596, 583–589",
    "date": "2021年7月"
@@ -3573,7 +3573,7 @@
   "trustText": "分析した猫は、どちらの実験も18匹だけです。「猫が喜んでいる」とまでは、まだ言えません。",
   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7536207/",
   "checked": "本文で確認しました。",
-  "who": "カレン・マッコームほか",
+  "who": "タスミン・ハンフリー、リアン・プループス、ジェマ・フォーマン、レベッカ・スプーナー、カレン・マッコーム",
   "about": "英サセックス大学、ポーツマス大学",
   "source": {
    "authors": "Humphrey, T., Proops, L., Forman, J., Spooner, R., McComb, K.",
@@ -3612,10 +3612,10 @@
   "trustText": "市販品のごみでも確かめています。ただし、大きな工場で同じように動くか、費用が合うかはこれからです。",
   "url": "https://www.nature.com/articles/s41586-026-10746-7",
   "checked": "論文の公開部分と大学の発表で確認しました。",
-  "who": "王勇（ワン・ヨン）ほか",
+  "who": "Ruiliang Gao、グラハム・ハッチングス、王勇（ワン・ヨン）（著者18人）",
   "about": "中国・浙江大学、英カーディフ大学、東京大学など",
   "source": {
-   "authors": "Gao, R., et al.",
+   "authors": "Ruiliang Gao, Liwei Zhang, Richard J. Lewis, Hao Wang, Zhiyan Pan, Yage Zhang, Zekai Yu, Zhiqiang Liu, Xiaolin Guo, Xiangbowen Du, Wencong Liu, Minghang Li, Shipan Liang, Bing Lu, Ichiro Daigo, Shanjun Mao, Graham J. Hutchings, Yong Wang",
    "title": "Catalyst-free, microdroplet-mediated waste plastic conversion to diacids",
    "journal": "Nature, 655, 917–924",
    "date": "2026年7月"
@@ -3768,7 +3768,7 @@
   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5559044/",
   "checked": "本文で確認しました。",
   "warn": "",
-  "who": "アシュリー・ウィランズ、エリザベス・ダンほか",
+  "who": "アシュリー・ウィランズ、エリザベス・ダン、ポール・スミーツ、レネ・ベッカーズ、マイケル・ノートン",
   "about": "米ハーバード・ビジネス・スクールなど",
   "source": {
    "authors": "Whillans, A. V., Dunn, E. W., Smeets, P., Bekkers, R., Norton, M. I.",
@@ -3819,7 +3819,7 @@
   "trustText": "行動、体の反応、受け止め方の3つを調べた点が強みです。ただし、教室は飼い主が選んでいるため、しつけ方だけが原因とは言い切れません。どちらが早く覚えるかも調べていません。",
   "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0225023",
   "checked": "本文で確認しました。",
-  "who": "アナ・カタリーナ・ヴィエイラ・デ・カストロほか",
+  "who": "アナ・カタリーナ・ヴィエイラ・デ・カストロ、ダニエル・フックス、ガブリエラ・ムニョス・モレロ、ステファニア・パストゥール、リリアナ・デ・ソウザ、アンナ・オルソン",
   "about": "ポルトガル・ポルト大学など",
   "source": {
    "authors": "Vieira de Castro, A. C., Fuchs, D., Morello, G. M., Pastur, S., de Sousa, L., Olsson, I. A. S.",
@@ -3876,8 +3876,8 @@
   "trustText": "検証の数が多く、方向は信頼できます。一方で結果のばらつきが大きく、やる気が弱い運動の計画では効果がほぼありませんでした。やりたいことに使うのがコツです。",
   "url": "https://www.tandfonline.com/doi/abs/10.1080/10463283.2024.2334563",
   "checked": "要旨と解説記事で確認し、本文とはまだ照合していません。",
-  "who": "ピーター・ゴルヴィツァーほか",
-  "about": "この方法を提唱した心理学者",
+  "who": "パスカル・シーラン、オリビア・リストロム、ピーター・ゴルヴィツァー",
+  "about": "ゴルヴィツァーは、この方法を提唱した心理学者",
   "source": {
    "authors": "Sheeran, P., Listrom, O., Gollwitzer, P. M.",
    "title": "The when and how of planning: Meta-analysis of the scope and components of implementation intentions in 642 tests",

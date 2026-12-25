@@ -147,7 +147,7 @@ const more=a=>(a.more||[]).map((m,i)=>`<section id="m${i}"><h2>${E(m.h)}</h2>${(
 const toc=a=>a.more?`<nav class="toc" aria-label="目次"><p>この記事で分かること</p>${a.more.map((m,i)=>`<a data-j href="#m${i}">${E(m.h)}</a>`).join('')}</nav>`:'';
 const next=a=>{const l=[...new Set([...(a.rel||[]).map(i=>A.find(x=>x.id===i)),...A.filter(x=>x.field===a.field)])].filter(x=>x&&x!==a).slice(0,3);return l.length?`<section><h2>つづけて読む</h2><div class="nx">${l.map(x=>`<a href="#a-${E(x.id)}">${E(x.title)}</a>`).join('')}</div></section>`:''};
 document.addEventListener('click',e=>{const j=e.target.closest('[data-j]');if(j){e.preventDefault();document.getElementById(j.getAttribute('href').slice(1)).scrollIntoView()}});
-const full=a=>`<a class="back" href="#${E(a.field)}">${E(F[a.field])}の一覧へ</a>${meta(a)}<h1>${E(a.title)}</h1><p class="top">${E(a.lead)}</p><p class="res"><b>${E(a.who)}</b>${a.about?`<br>${E(a.about)}`:''}</p>${plate(a)}
+const full=a=>`<a class="back" href="#${E(a.field)}">${E(F[a.field])}の一覧へ</a>${meta(a)}<h1>${E(a.title)}</h1><p class="top">${E(a.lead)}</p><p class="res"><b>${E(a.who)}</b>${/著者\d+人/.test(a.who)?'<br>全員の名前は、下の「出典」にあります。':''}${a.about?`<br>${E(a.about)}`:''}</p>${plate(a)}
 <section><h2>${a.kind==='patent'?'どんな発明か':'何が分かったのか'}</h2>${(a.found||[]).map(t=>`<p>${E(t)}</p>`).join('')}</section>${visual(a.visual)}
 <section><h2>${E(a.useHead)}</h2><ol>${(a.use||[]).map(t=>`<li><span>${E(t)}</span></li>`).join('')}</ol>${a.warn?`<p class="warn">${E(a.warn)}</p>`:''}${tool(a.tool)}<p class="note">${E(a.useNote)}</p></section>
 ${toc(a)}${more(a)}
