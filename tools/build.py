@@ -9,14 +9,14 @@ arts=[a for a in json.load(open(f'{SRC}/articles.json')) if a['id'] not in HOLD 
 s=open(f'{SRC}/template.html').read()
 shutil.rmtree(OUT,ignore_errors=True);os.makedirs(OUT)
 os.makedirs(f'{OUT}/_t');open(f'{OUT}/articles.json','w').write(json.dumps(arts,ensure_ascii=False,separators=(',',':')))
-F={'new':'最新','odd':'ふしぎ','people':'恋と人','animals':'動物','ai':'AI','brain':'脳','mind':'心','econ':'経済','chem':'化学','space':'宇宙'}
+F={'new':'最新','odd':'ふしぎ','people':'恋と人','patent':'特許','animals':'動物','ai':'AI','brain':'脳','mind':'心','econ':'経済','chem':'化学','space':'宇宙'}
 path=lambda h:'/' if h=='new' else f'/a/{h[2:]}/' if h[:2]=='a-' else f'/guide/{h[2:]}/' if h[:2]=='g-' else f'/q/{h[2:]}/' if h[:2]=='q-' else f'/{h}/'
 Q=dict(re.findall(r'"(\w[\w-]*)": \["([^"]+)", \[',s.split('const Q=')[1].split('\n')[0]))
-pages=[(h,('つかう論文｜研究を、暮らしに使える形に' if h=='new' else {'odd':'ふしぎな研究｜つかう論文','people':'恋と人づきあいの研究｜つかう論文'}.get(h,f'{t}の研究｜つかう論文')),('世界の研究をわかりやすく紹介し、今日の使い方まで示す読みもの。出典と、どこまで信じてよいかも書いています。' if h=='new' else {'odd':'イグ・ノーベル賞の研究など、笑えて考えさせられる研究を、使い方と確かさつきで紹介します。','people':'ひかれ合う理由、初対面の会話、友だちとの距離。人と人のあいだの研究を、使い方と確かさつきで紹介します。'}.get(h,f'{t}の研究を、使い方と確かさつきで紹介します。'))) for h,t in F.items()]
+pages=[(h,('つかう論文｜研究を、暮らしに使える形に' if h=='new' else {'odd':'ふしぎな研究｜つかう論文','people':'恋と人づきあいの研究｜つかう論文','patent':'おもしろい特許｜つかう論文'}.get(h,f'{t}の研究｜つかう論文')),('世界の研究をわかりやすく紹介し、今日の使い方まで示す読みもの。出典と、どこまで信じてよいかも書いています。' if h=='new' else {'odd':'イグ・ノーベル賞の研究など、笑えて考えさせられる研究を、使い方と確かさつきで紹介します。','people':'ひかれ合う理由、初対面の会話、友だちとの距離。人と人のあいだの研究を、使い方と確かさつきで紹介します。','patent':'思わず笑う発明から暮らしを変えた発明まで、おもしろい特許を公報から紹介。いまの権利の状態と、効果が確かめられているかも書きます。'}.get(h,f'{t}の研究を、使い方と確かさつきで紹介します。'))) for h,t in F.items()]
 pages+=[(f'q-{k}',f'{t}ときに読む研究｜つかう論文' if not t.endswith(('う','り')) else f'「{t}」に効く研究の読みもの｜つかう論文',f'「{t}」という悩みに関わる研究を、使い方と確かさつきでまとめました。') for k,t in Q.items()]
 pages+=[('g-switch','脳のスイッチを、自分で押す｜つかう論文','緊張、やる気、怒り、集中。いまの状態から、研究に基づく動かし方を選べます。5分の呼吸の案内つき。'),('g-motivation','やる気を動かす、7日間の練習｜つかう論文','やる気が出ないときの、1日10分の練習。始める前と後のやる気を記録し、自分に合う方法を探します。')]
 pages+=[('a-'+a['id'],a['title']+'｜つかう論文',a['lead']) for a in arts]
-ld={'a-'+a['id']:{'@context':'https://schema.org','@type':'Article','headline':a['title'],'description':a['lead'],'datePublished':a['date'],'dateModified':a.get('updated',a['date']),'inLanguage':'ja','mainEntityOfPage':HOST+path('a-'+a['id']),'publisher':{'@type':'Organization','name':'つかう論文'},'citation':{'@type':'ScholarlyArticle','name':a['source']['title'],'url':a['url']}} for a in arts}
+ld={'a-'+a['id']:{'@context':'https://schema.org','@type':'Article','headline':a['title'],'description':a['lead'],'datePublished':a['date'],'dateModified':a.get('updated',a['date']),'inLanguage':'ja','mainEntityOfPage':HOST+path('a-'+a['id']),'publisher':{'@type':'Organization','name':'つかう論文'},'citation':{'@type':'CreativeWork' if a.get('kind')=='patent' else 'ScholarlyArticle','name':a['source']['title'],'url':a['url']}} for a in arts}
 h=functools.partial(SimpleHTTPRequestHandler,directory=OUT);h.log_message=lambda *a:None
 class H(SimpleHTTPRequestHandler):
     def __init__(self,*a,**k):super().__init__(*a,directory=OUT,**k)

@@ -64,7 +64,7 @@ figure{margin:44px 0 0;padding:26px 0;border-block:1px solid var(--line)}figcapt
 .bar{font-size:15px}.bar+.bar{margin-top:16px}.bar div{display:flex;align-items:center;gap:12px}.bar i{height:7px;background:var(--ink)}.bar:first-child i{background:var(--ac)}.bar b{font:500 23px/1.3 "Shippori Mincho",serif;white-space:nowrap}
 .trow{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:14px;padding:12px 0}.trow+.trow{border-top:1px solid var(--line)}.trow b{font-weight:500}
 table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.7}th,td{text-align:left;vertical-align:top;padding:12px 14px 12px 0;border-bottom:1px solid var(--line)}th{font-weight:500}tr:first-child th{font-size:13px;color:var(--sub);white-space:nowrap}.tw{overflow-x:auto;margin:20px 0;border-top:1px solid var(--line)}.kv{margin:18px 0;border-block:1px solid var(--line)}section h3{font-size:18px;margin:28px 0 6px}section p+.note{margin-top:14px!important}section[id]{scroll-margin-top:64px}
-section p+ol{margin-top:18px}
+section p+ol{margin-top:18px}section ol+p{margin-top:18px}
 .toc{position:static;border-block:1px solid var(--line);margin-top:52px;padding:20px 0}.toc p{font-size:14px;color:var(--sub);margin-bottom:4px}.toc a,.nx a{display:flex;align-items:center;min-height:46px;padding:6px 0;line-height:1.6;text-decoration:none;border-top:1px solid var(--line)}.toc p+a{border-top:0}.nx a:last-child{border-bottom:1px solid var(--line)}.toc a:hover,.nx a:hover{text-decoration:underline;text-underline-offset:5px}
 ol{list-style:none;margin:0;padding:0;counter-reset:n;border-top:1px solid var(--line)}li{counter-increment:n;display:grid;grid-template-columns:34px minmax(0,1fr);padding:15px 0;border-bottom:1px solid var(--line)}li::before{content:counter(n);font:500 21px/1.45 "Shippori Mincho",serif;color:var(--ac)}
 .note{font-size:14px;color:var(--sub);margin-top:16px!important;line-height:1.8}.warn{border:1px solid var(--ac);border-radius:2px;padding:14px 18px;margin-top:22px!important}
@@ -83,7 +83,7 @@ footer{border-top:1px solid var(--line);padding-block:40px 54px;font-size:14px;c
 <footer><div class="in"><p>どの記事にも、使い方と、元の論文へのリンクを載せています。「確かさ」は5段階で、証拠が弱いものは弱いと書きます。</p><p style="margin-top:12px">記事はAIが論文と資料を読んで作り、確かさは論文の内容をもとに編集上判断しています。</p><p style="margin-top:12px"><a href="/about/">このサイトについて・アクセス解析</a></p></div></footer>
 <script>{
 const $=i=>document.getElementById(i),E=x=>String(x??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
-const F={new:'最新',odd:'ふしぎ',people:'恋と人',animals:'動物',ai:'AI',brain:'脳',mind:'心',econ:'経済',chem:'化学',space:'宇宙'};let A=[],tick=0;
+const F={new:'最新',odd:'ふしぎ',people:'恋と人',patent:'特許',animals:'動物',ai:'AI',brain:'脳',mind:'心',econ:'経済',chem:'化学',space:'宇宙'};let A=[],tick=0;
 $('tabs').innerHTML=Object.entries(F).map(([k,v])=>`<button role="tab" data-f="${k}" aria-controls="main">${v}</button>`).join('');
 const tabs=[...$('tabs').children];
 // 図版：分野ごとの描き方。記事のidから毎回ちがう絵になる
@@ -113,7 +113,7 @@ ${SW.map(b=>`<section class="st"><p class="when">${b[0]}</p><div><h2>${b[1]}</h2
 <section><h2>機械で動かす研究は、どこまで来たか</h2><p>脳の画像を見ながら、やる気に関わる場所を自分で動かした実験があります。光で神経細胞を操る技術は、2026年のノーベル賞に選ばれました。</p><p><a href="#a-motivation-switch">やる気の実験を読む</a><br><a href="#a-optogenetics">光で操る技術を読む</a></p><p>どちらも、いま家庭で使えるものではありません。市販の「脳を鍛える」装置は、偽の装置と比べた試験があるかを確かめてから選んでください。</p></section>
 <p class="note" style="margin-top:36px!important">研究の紹介で、治療の案内ではありません。気分の落ち込みや不安が続くときは、医療機関に相談してください。</p></article>`;
 const wireSw=()=>{const P=[['吸う',3,.86],['もう一度、短く吸う',1,1],['長く吐く',6,.45]],o=$('orb'),t=$('bt'),b=$('bb');const stop=m=>{clearInterval(tick);tick=0;o.style.transition='transform .6s';o.style.transform='scale(.45)';t.textContent=m;b.textContent='始める'};b.onclick=()=>{if(tick){stop('おつかれさまでした。');return}b.textContent='止める';let n=0;const f=()=>{if(n>=300){stop('5分たちました。ふつうの呼吸に戻してください。');return}let k=n%10,i=k<3?0:k<4?1:2;if(k===0||k===3||k===4){o.style.transition=`transform ${P[i][1]}s ease-in-out`;o.style.transform=`scale(${P[i][2]})`}const l=300-n;t.textContent=`${P[i][0]}　残り${Math.floor(l/60)}分${String(l%60).padStart(2,'0')}秒`;n++};f();tick=setInterval(f,1000)}};
-const C={brain:['#fff','#4b4668','#b5523a'],econ:['#fff','#31556b','#b5523a'],space:['#fff','#27355c','#c8743a'],chem:['#fff','#2f5a68','#b04a3c'],medical:['#fff','#a5525a','#8a2b3a'],ai:['#fff','#4a4f86','#4a4f86'],mind:['#fff','#7a6238','#a4552f'],animals:['#fff','#46553f','#a8602c'],odd:['#fff','#5b4a72','#c07a2c'],people:['#fff','#8a4a5c','#8a2b3a']};
+const C={brain:['#fff','#4b4668','#b5523a'],econ:['#fff','#31556b','#b5523a'],space:['#fff','#27355c','#c8743a'],chem:['#fff','#2f5a68','#b04a3c'],medical:['#fff','#a5525a','#8a2b3a'],ai:['#fff','#4a4f86','#4a4f86'],mind:['#fff','#7a6238','#a4552f'],animals:['#fff','#46553f','#a8602c'],odd:['#fff','#5b4a72','#c07a2c'],people:['#fff','#8a4a5c','#8a2b3a'],patent:['#fff','#3f5b57','#b5523a']};
 const plate=a=>{let s=7;for(const c of a.id)s=(s*31+c.charCodeAt())>>>0;const R=(m=0,M=1)=>{s=(s*1664525+1013904223)>>>0;return m+(M-m)*s/4294967296},f=v=>v.toFixed(1),[bg,ln,ac]=C[a.field]||C.mind;let g='';
  const T=Math.PI*2;
  if(a.field==='space'){const x=R(150,250),y=R(140,165),r=R(66,88),t=R(-35,35);for(let i=0;i<38;i++)g+=`<circle cx="${f(R(0,400))}" cy="${f(R(0,300))}" r="${f(R(.4,1.3))}" fill="${ln}" stroke="none"/>`;
@@ -134,10 +134,11 @@ const plate=a=>{let s=7;for(const c of a.id)s=(s*31+c.charCodeAt())>>>0;const R=
   else{const x=R(180,220),y=R(140,160),e=R(.32,.5),w=R(0,30);for(let i=0;i<30;i++)g+=`<ellipse cx="${f(x)}" cy="${f(y)}" rx="138" ry="${f(138*e)}" transform="rotate(${f(w+i*6)} ${f(x)} ${f(y)})" ${i===0?`stroke="${ac}" stroke-width="1.8"`:'opacity=".7"'}/>`}}
  return`<div class="fig"><svg class="pl" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true" style="background:${bg}"><g fill="none" stroke="${ln}" stroke-width=".9">${g}</g></svg></div>`};
 const sure=n=>`<span class="sure" role="img" aria-label="確かさ 5段階中${+n}">確かさ${[1,2,3,4,5].map(i=>`<i class="${i<=n?'f':''}"></i>`).join('')}</span>`;
+const mark=a=>a.kind==='patent'?`<span class="sure">特許：${E(a.status)}</span>`:sure(a.trust);
 const meta=a=>{const d=String(a.date).split('-');return`<p class="meta">${E(F[a.field])}　${+d[1]}月${+d[2]}日${a.prize?`　<span class="prize">${E(a.prize)}</span>`:''}</p>`};
 const by=a=>`<p class="by">${E(a.who)}<br>${E(String(a.source?.journal||'').split(',')[0])}　${E(a.source?.date)}</p>`;
-const lead=a=>`<a class="lead" href="#a-${E(a.id)}">${plate(a)}<div>${meta(a)}<h1>${E(a.title)}</h1><p>${E(a.lead)}</p>${by(a)}${sure(a.trust)}</div></a>`;
-const card=a=>`<a href="#a-${E(a.id)}">${plate(a)}<div>${meta(a)}<h2>${E(a.title)}</h2>${by(a)}${sure(a.trust)}</div></a>`;
+const lead=a=>`<a class="lead" href="#a-${E(a.id)}">${plate(a)}<div>${meta(a)}<h1>${E(a.title)}</h1><p>${E(a.lead)}</p>${by(a)}${mark(a)}</div></a>`;
+const card=a=>`<a href="#a-${E(a.id)}">${plate(a)}<div>${meta(a)}<h2>${E(a.title)}</h2>${by(a)}${mark(a)}</div></a>`;
 const visual=v=>{if(!v)return'';let b;
  if(v.type==='dots'){const N=Math.min(200,+v.of||100);b=`<div class="dots" role="img" aria-label="${N}のうち${+v.n}">${Array.from({length:N},(_,i)=>`<i class="${i<v.n?'f':''}"></i>`).join('')}</div>`}
  else if(v.type==='bars'){const m=Math.max(...v.rows.map(r=>+r[1]))||1;b=v.rows.map(r=>`<div class="bar">${E(r[0])}<div><i style="width:${Math.max(.6,r[1]/m*72)}%"></i><b>${E(r[2]??r[1])}</b></div></div>`).join('')}
@@ -156,11 +157,11 @@ const toc=a=>a.more?`<nav class="toc" aria-label="目次"><p>この記事で分�
 const next=a=>{const l=[...new Set([...(a.rel||[]).map(i=>A.find(x=>x.id===i)),...A.filter(x=>x.field===a.field)])].filter(x=>x&&x!==a).slice(0,3);return l.length?`<section><h2>つづけて読む</h2><div class="nx">${l.map(x=>`<a href="#a-${E(x.id)}">${E(x.title)}</a>`).join('')}</div></section>`:''};
 document.addEventListener('click',e=>{const j=e.target.closest('[data-j]');if(j){e.preventDefault();document.getElementById(j.getAttribute('href').slice(1)).scrollIntoView()}});
 const full=a=>`<a class="back" href="#${E(a.field)}">${E(F[a.field])}の一覧へ</a>${meta(a)}<h1>${E(a.title)}</h1><p class="top">${E(a.lead)}</p><p class="res"><b>${E(a.who)}</b>${a.about?`<br>${E(a.about)}`:''}</p>${plate(a)}
-<section><h2>何が分かったのか</h2>${(a.found||[]).map(t=>`<p>${E(t)}</p>`).join('')}</section>${visual(a.visual)}
+<section><h2>${a.kind==='patent'?'どんな発明か':'何が分かったのか'}</h2>${(a.found||[]).map(t=>`<p>${E(t)}</p>`).join('')}</section>${visual(a.visual)}
 <section><h2>${E(a.useHead)}</h2><ol>${(a.use||[]).map(t=>`<li><span>${E(t)}</span></li>`).join('')}</ol>${a.warn?`<p class="warn">${E(a.warn)}</p>`:''}${tool(a.tool)}<p class="note">${E(a.useNote)}</p></section>
 ${toc(a)}${more(a)}
-<section><h2>どこまで信じてよいか</h2><p style="margin-bottom:8px">${sure(a.trust)}　${E(a.trustTitle)}</p><p style="margin:0">${E(a.trustText)}</p></section><section><h2>出典</h2><dl><dt>論文名</dt><dd>${E(a.source?.title)}</dd><dt>著者</dt><dd>${E(a.source?.authors)}</dd><dt>掲載</dt><dd>${E(a.source?.journal)}</dd><dt>発表</dt><dd>${E(a.source?.date)}</dd><dt>確認</dt><dd>${E(a.checked)}</dd></dl>${/^https:\/\//.test(a.url)?`<a class="go" href="${E(a.url)}">出典のページを読む（英語）</a>`:''}</section>${next(a)}`;
-const CI={odd:['ふしぎな研究','くだらないようで、確かめるとおもしろい。笑えて、そのあと考えさせられる研究を集めました。'],people:['恋と人づきあいの研究','ひかれ合う理由、初対面の会話、友だちとの距離。人と人のあいだを調べた研究です。']};
+<section><h2>${a.kind==='patent'?'この特許から言えること':'どこまで信じてよいか'}</h2><p style="margin-bottom:8px">${mark(a)}　${E(a.trustTitle)}</p><p style="margin:0">${E(a.trustText)}</p></section><section><h2>出典</h2><dl><dt>${a.kind==='patent'?'特許名':'論文名'}</dt><dd>${E(a.source?.title)}</dd><dt>${a.kind==='patent'?'発明者':'著者'}</dt><dd>${E(a.source?.authors)}</dd><dt>${a.kind==='patent'?'番号':'掲載'}</dt><dd>${E(a.source?.journal)}</dd><dt>${a.kind==='patent'?'成立':'発表'}</dt><dd>${E(a.source?.date)}</dd>${a.kind==='patent'?`<dt>状態</dt><dd>${E(a.status)}</dd>`:''}<dt>確認</dt><dd>${E(a.checked)}</dd></dl>${/^https:\/\//.test(a.url)?`<a class="go" href="${E(a.url)}">${a.kind==='patent'?'特許の公報を読む（英語）':'出典のページを読む（英語）'}</a>`:''}</section>${next(a)}`;
+const CI={odd:['ふしぎな研究','くだらないようで、確かめるとおもしろい。笑えて、そのあと考えさせられる研究を集めました。'],people:['恋と人づきあいの研究','ひかれ合う理由、初対面の会話、友だちとの距離。人と人のあいだを調べた研究です。'],patent:['おもしろい特許','思わず笑う発明から、暮らしを変えた発明まで。特許は「新しい工夫」と認められたしるしで、効果を確かめたものとは限りません。記事では、いまも権利が続いているか、効果を調べた研究があるかも書きます。']};
 const fresh=l=>{const n=A.filter(x=>x.date>'2026-12-24'&&x!==l).slice(0,6);return n.length?`<div class="sec"><h2>新しく書いた記事</h2></div><div class="rest">${n.map(card).join('')}</div>`:''};
 const pub=a=>{const m=String(a.source.date).match(/(\d{4})年(?:(\d+)月)?/);return m?m[1]*100+ +(m[2]||0):0};
 const P=h=>h==='new'?'/':h.startsWith('a-')?`/a/${h.slice(2)}/`:h.startsWith('g-')?`/guide/${h.slice(2)}/`:h.startsWith('q-')?`/q/${h.slice(2)}/`:`/${h}/`;
