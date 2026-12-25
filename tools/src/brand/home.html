@@ -1,0 +1,15 @@
+<style>
+.r-cover{max-width:1080px;margin:26px auto 0;padding:0 22px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(24px,5vw,56px)}
+.r-cover__tag{font-size:12px;font-weight:700;letter-spacing:.17em;color:var(--ac);display:flex;align-items:center;gap:8px}
+.r-cover__tag:before{content:"";width:14px;height:2px;background:currentColor}
+.r-cover__title{font-family:"Shippori Mincho","Hiragino Mincho ProN",serif;font-weight:600;font-size:clamp(31px,4.4vw,53px);line-height:1.24;letter-spacing:.025em;margin:9px 0 13px}
+.r-cover__copy{color:#535052;line-height:1.7;font-size:15px;max-width:34em}
+.r-cover__action{display:inline-flex;gap:.7em;align-items:center;min-height:44px;background:#832b3d;color:white;padding:8px 18px;margin-top:15px;border-radius:4px;text-decoration:none;font-weight:700;font-size:14px}
+.r-cover__action:hover{background:#64202e}.r-cover__image{display:block;width:100%;height:auto}
+#main{scroll-margin-top:55px}
+@media(max-width:700px){.r-cover{margin-top:19px;grid-template-columns:minmax(0,1fr);gap:16px}.r-cover__title{margin:6px 0 9px}.r-cover__image{width:100%;max-height:160px;object-fit:contain;background:#fcf6f2}.r-cover__action{margin-top:11px}}
+</style>
+<section class="r-cover" aria-label="つかう論文の紹介">
+<div><p class="r-cover__tag">研究を、日常へ</p><p class="r-cover__title">論文から、<br>今日のヒントを。</p><p class="r-cover__copy">何がわかったか。どこまで信じてよいか。暮らしでどう使えるか。</p><a class="r-cover__action" data-j href="#main">記事を読む <span aria-hidden="true">↓</span></a></div>
+<img class="r-cover__image" src="/assets/research-cover.svg" width="560" height="356" alt="" decoding="async" fetchpriority="high">
+</section>
