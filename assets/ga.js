@@ -16,6 +16,6 @@
   // 道具が使われた回数だけを数える（選んだ中身は送らない）
   document.addEventListener("click", function(e){
     var b = e.target.closest && e.target.closest("button[id]");
-    if (b && ["bb","copy"].indexOf(b.id) >= 0) gtag("event", "tool_use", {tool: b.id, page_path: location.pathname});
+    if (b && ["bb"].indexOf(b.id) >= 0) gtag("event", "tool_use", {tool: b.id, page_path: location.pathname});
   });
 })();
